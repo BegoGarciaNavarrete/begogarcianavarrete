@@ -1,6 +1,6 @@
 <div align="center">
 
-# Begoña García
+<img src="./assets/github_cabecera.webp" alt="Begoña García — Desarrollo Web Full Stack" width="100%" />
 
 ### Desarrollo Web Full Stack — Código con buen criterio
 
