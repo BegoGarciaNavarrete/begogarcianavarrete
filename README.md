@@ -2,7 +2,7 @@
 
 <img src="./assets/github_cabecera.webp" alt="Begoña García — Desarrollo Web Full Stack" width="100%" />
 
-### Desarrollo Web Full Stack — Código con buen criterio
+### Código con buen criterio
 
 ![Texto animado](https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1000&color=38BDF8&center=true&vCenter=true&width=550&lines=Creando+soluciones+digitales;Aprendiendo+algo+nuevo+cada+dia;De+la+idea+al+codigo;Crear.+Desarrollar.+Evolucionar.)
 
