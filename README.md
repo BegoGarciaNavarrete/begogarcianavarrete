@@ -1,166 +1,119 @@
 <div align="center">
 
-# 👋 ¡Hola! Soy Begoña
+# Begoña García
 
-### 🐍 Aprendiendo desarrollo de software con Python
+### Desarrollo Web Full Stack — Código con buen criterio
 
-**Explorando el mundo de la programación, una línea de código a la vez.**
 ![Texto animado](https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1000&color=38BDF8&center=true&vCenter=true&width=550&lines=Creando+soluciones+digitales;Aprendiendo+algo+nuevo+cada+dia;De+la+idea+al+codigo;Crear.+Desarrollar.+Evolucionar.)
 
-
 <br>
 
-![Python](https://img.shields.io/badge/Python-En%20aprendizaje-3776AB?style=for-the-badge&logo=python&logoColor=white)
-
-![GitHub](https://img.shields.io/badge/Mi%20aventura%20como%20dev-Acaba%20de%20empezar-181717?style=flat-square&logo=github)
+![Full Stack](https://img.shields.io/badge/Full_Stack-Desarrollo_Web-1E293B?style=for-the-badge)
+![Python & SQL](https://img.shields.io/badge/Python_%26_SQL-Backend_%26_Datos-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![IA & Agentes](https://img.shields.io/badge/IA_%26_Agentes-Google_Antigravity-B93F1C?style=for-the-badge&logo=google&logoColor=white)
+![Cloudflare Pages](https://img.shields.io/badge/Cloudflare_Pages-Despliegue-F38020?style=for-the-badge&logo=cloudflarepages&logoColor=white)
 
 </div>
 
 ---
 
-## 🧑‍💻 Sobre mí
+## Sobre mí · A qué me dedico
 
-¡Bienvenido a mi pequeño rincón de GitHub!
+Construyo aplicaciones web con lógica sólida en **Python**, bases de datos bien pensadas y flujos asistidos por **inteligencia artificial**; todo ello con paciencia, curiosidad y la firme convicción de que casi cualquier error se arregla leyendo bien el mensaje (después de respirar hondo).
 
-Estoy dando mis primeros pasos en el desarrollo de software.
+Me dedico a diseñar y desarrollar proyectos web completos: desde estructurar la lógica en backend y modelar bases de datos relacionales hasta conectar interfaces limpias y publicarlas en producción. Actualmente sigo profundizando en el **Máster de Desarrollo Web Full Stack**, combinando buenas prácticas de ingeniería (principios **SOLID**, **POO** y **ORM** con SQLAlchemy) con herramientas modernas de IA y automatización.
 
-Actualmente estoy cursando un máster de programación,
-en el que sigo adquiriendo nuevos conocimientos y
-descubriendo todo lo que puedo llegar a crear con código.
-
-Mi punto de partida ha sido **Python**, un lenguaje con
-el que estoy aprendiendo los fundamentos de la programación.
-
-Me considero una persona curiosa, con ganas de aprender,
-experimentar y superar nuevos retos.
-
-Este perfil será mi espacio para compartir lo que voy
-aprendiendo, mis prácticas y los proyectos que vaya
-desarrollando a lo largo del camino.
-
-**Mi objetivo no es demostrar que lo sé todo, sino
-mostrar cómo sigo aprendiendo.**
-
----
-
-## 🛠️ Mi caja de herramientas
-
-Estas son las tecnologías y herramientas con las que
-he comenzado a trabajar:
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,vscode,git,github&theme=dark" />
-
-</div>
-
-<br>
-
-| Tecnología | Mi experiencia actual |
+| Pilar | Enfoque |
 |:---|:---|
-| 🐍 Python | Aprendiendo y practicando |
-| 💻 Visual Studio Code | Mi entorno de desarrollo |
-| 🌿 Git | Aprendiendo control de versiones |
-| 🐙 GitHub | Compartiendo y organizando mi código |
+| **01 · Desarrollo Backend y Datos** | Modelado de tablas, consultas SQL, relaciones y arquitectura limpia para que los datos estén siempre en su sitio. |
+| **02 · Desarrollo Asistido por IA** | Uso de Google Antigravity, NotebookLM, Stitch y protocolo MCP para prototipar, documentar y acelerar flujos con criterio técnico. |
+| **03 · Publicación en la Web** | Control de versiones con Git y GitHub y despliegue continuo en Cloudflare Pages para que cada proyecto sea rápido, seguro y accesible. |
 
 ---
 
-## 🚀 Mi camino como desarrollador
+## Stack tecnológico y herramientas
 
-Cada gran proyecto comienza con una primera línea de código.
+<div align="center">
 
-### 📍 Mi punto de partida
+<img src="https://skillicons.dev/icons?i=python,html,css,js,mysql,postgres,supabase,git,github,vscode,linux,bash,cloudflare&theme=dark" alt="Tecnologías principales" />
 
-- ✅ Dar el primer paso en el mundo de la programación.
-- ✅ Comenzar a trabajar con Python.
-- ✅ Conocer herramientas como VS Code, Git y GitHub.
-- 🔄 Continuar avanzando en mi máster de programación.
-- 🎯 Seguir desarrollando mis habilidades mediante la práctica.
-- 🎯 Crear proyectos propios que me permitan aplicar lo aprendido.
+</div>
 
----
+<br>
 
-## 🧪 Mi laboratorio de código
+### 01 · Programación y desarrollo web
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![POO](https://img.shields.io/badge/POO-Clases_%26_Herencia-6366F1?style=for-the-badge)
+![Pseudocódigo](https://img.shields.io/badge/Pseudoc%C3%B3digo-L%C3%B3gica_%26_Algoritmos-475569?style=for-the-badge)
 
-Este es mi espacio de experimentación.
+### 02 · Bases de datos y gestión de información
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy_ORM-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-JOINs_%26_Subconsultas-0EA5E9?style=for-the-badge)
 
-Aquí iré compartiendo:
+### 03 · Control de versiones y entornos de desarrollo
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux_%26_Terminal-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Zsh](https://img.shields.io/badge/Zsh-F15A24?style=for-the-badge&logo=zsh&logoColor=white)
 
-- 🐍 Ejercicios y prácticas.
-- 💡 Pequeños proyectos personales.
-- 🧩 Retos de programación.
-- 🛠️ Experimentos con nuevas herramientas.
-- 📚 Recursos y aprendizajes interesantes.
+### 04 · Inteligencia artificial aplicada al desarrollo
+![Google Antigravity](https://img.shields.io/badge/Google_Antigravity-4285F4?style=for-the-badge&logo=google&logoColor=white)
+![Google NotebookLM](https://img.shields.io/badge/NotebookLM-34A853?style=for-the-badge&logo=google&logoColor=white)
+![Google Stitch](https://img.shields.io/badge/Google_Stitch-FBBC05?style=for-the-badge&logo=google&logoColor=black)
+![MCP](https://img.shields.io/badge/Model_Context_Protocol_(MCP)-7C3AED?style=for-the-badge)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Open Agent Manager](https://img.shields.io/badge/Open_Agent_Manager-0F766E?style=for-the-badge)
 
-> 💡 Cada proyecto será una oportunidad para aprender
-> algo nuevo y mejorar mi forma de programar.
-
----
-
-## 📂 Mis proyectos
-
-🚧 **Sección en construcción**
-
-Estoy dando forma a mis primeros proyectos.
-
-Poco a poco iré incorporando repositorios con ejercicios,
-soluciones y aplicaciones desarrolladas durante mi formación.
-
-**Lo importante no es empezar con grandes proyectos,
-sino comenzar a construir.**
-
----
-
-## 🧭 Mi filosofía de aprendizaje
-
-```text
-┌───────────────────────────────────────┐
-│                                       │
-│      MI MODO DESARROLLADOR            │
-│                                       │
-│  01. Aprender los fundamentos         │
-│  02. Practicar lo aprendido           │
-│  03. Equivocarme y entender por qué   │
-│  04. Encontrar soluciones             │
-│  05. Mejorar y volver a intentarlo    │
-│                                       │
-│      ESTADO: EN CONSTANTE             │
-│              APRENDIZAJE 🟢           │
-│                                       │
-└───────────────────────────────────────┘
-```
+### 05 · Infraestructura y despliegue web
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
+![Cloudflare Pages](https://img.shields.io/badge/Cloudflare_Pages-F38020?style=for-the-badge&logo=cloudflarepages&logoColor=white)
 
 ---
 
-## 🎯 Mi próximo objetivo
+## Formación y certificaciones
 
-Seguir consolidando mis conocimientos de programación
-y comenzar a desarrollar proyectos cada vez más completos.
+Recorrido formativo en el **Máster de Desarrollo Web Full Stack**, con acceso a cada certificado obtenido:
 
-Quiero que este perfil sea un reflejo real de mi evolución,
-desde mis primeros ejercicios hasta los proyectos que
-sea capaz de desarrollar en el futuro.
+| Módulo | Contenido principal | Estado |
+|:---|:---|:---|
+| **Pseudocódigo** | Bases del pensamiento lógico, algoritmos y resolución estructurada de problemas. | [Ver certificado](https://github.com/begogarcianavarrete/web-personal-cloudflare/blob/main/assets/certificados/begona-garcia-navarrete-pseudocodigo.png) |
+| **Linux y la terminal** | Navegación, permisos, gestión de archivos y flujo diario desde consola. | [Ver certificado](https://github.com/begogarcianavarrete/web-personal-cloudflare/blob/main/assets/certificados/begona-garcia-navarrete-linux-y-la-terminal.png) |
+| **Python** | Fundamentos del lenguaje, estructuras de datos, funciones y programación orientada a objetos. | [Ver certificado](https://github.com/begogarcianavarrete/web-personal-cloudflare/blob/main/assets/certificados/begona-garcia-navarrete-python.png) |
+| **Principios SOLID y acceso a Bases de datos** | Código desacoplado, mantenible y conexión segura con motores de bases de datos. | [Ver certificado](https://github.com/begogarcianavarrete/web-personal-cloudflare/blob/main/assets/certificados/begona-garcia-navarrete-principios-solid-y-acceso-a-bases-de-datos.png) |
+| **ORM en Python** | Mapeo objeto-relacional con SQLAlchemy para trabajar con tablas como objetos. | [Ver certificado](https://github.com/begogarcianavarrete/web-personal-cloudflare/blob/main/assets/certificados/begona-garcia-navarrete-uso-de-orms-en-python.png) |
+| **Python Avanzado** | Patrones avanzados, modularidad, manejo de errores y buenas prácticas de desarrollo. | [Ver certificado](https://github.com/begogarcianavarrete/web-personal-cloudflare/blob/main/assets/certificados/begona-garcia-navarrete-python-avanzado-.png) |
+| **Git y GitHub** | Control de versiones, ramas, repositorios remotos y flujo de trabajo colaborativo. | [Ver certificado](https://github.com/begogarcianavarrete/web-personal-cloudflare/blob/main/assets/certificados/begona-garcia-navarrete-git-y-github.png) |
+| **SQL** | Consultas relacionales, JOINs, subconsultas, agregaciones y diseño de esquemas. | [Ver certificado](https://github.com/begogarcianavarrete/web-personal-cloudflare/blob/main/assets/certificados/begona-garcia-navarrete-sql.png) |
+| **IA Google Antigravity, Automatizaciones y agentes** | Desarrollo asistido por IA, conexión mediante MCP y gestión de agentes inteligentes. | Formación aplicada |
 
 ---
 
-## 🤝 Conectemos
+## Proyecto destacado
 
-Creo que una de las mejores formas de aprender
-es compartir conocimientos con otras personas.
+### [web-personal-cloudflare](https://github.com/begogarcianavarrete/web-personal-cloudflare)
+Sitio web personal estático desarrollado en **HTML, CSS y JavaScript puros**, con estética editorial y preparado para despliegue continuo en **Cloudflare Pages** (incluyendo cabeceras de seguridad en `_headers` y configuración para Wrangler en `wrangler.jsonc`).
 
-Me interesa descubrir proyectos, intercambiar ideas
-y aprender de la comunidad de desarrolladores.
+---
 
-**¡Toda gran trayectoria comienza con un primer paso!**
+## Contacto
+
+Si quieres proponer una colaboración, comentar una idea o compartir un proyecto interesante:
+
+[![Email](https://img.shields.io/badge/Email-bego.navarrete%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bego.navarrete@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-begogarcianavarrete-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/begogarcianavarrete)
+![LinkedIn](https://img.shields.io/badge/LinkedIn-En_construcci%C3%B3n-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)
 
 ---
 
 <div align="center">
 
-### 💻 APRENDER · PRACTICAR · CONSTRUIR
-
-**Hoy aprendiendo. Mañana construyendo cosas que todavía no imagino.**
-
-🚀
+**De la idea en papel a la web publicada, cuidando tanto la arquitectura como los detalles.**
 
 </div>
