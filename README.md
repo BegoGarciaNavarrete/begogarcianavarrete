@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/github_cabecera.webp" alt="Begoña García — Desarrollo Web Full Stack" width="100%" />
+<img src="./assets/github_cabecera.webp.webp" alt="Begoña García — Desarrollo Web Full Stack" width="100%" />
 
 <br>
 
