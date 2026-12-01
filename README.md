@@ -93,9 +93,8 @@ Recorrido formativo en el **Máster de Desarrollo Web Full Stack**, con acceso a
 
 ## Proyecto destacado
 
-### [web-personal-cloudflare](https://github.com/begogarcianavarrete/web-personal-cloudflare)
-Sitio web personal estático desarrollado en **HTML, CSS y JavaScript puros**, con estética editorial y preparado para despliegue continuo en **Cloudflare Pages** (incluyendo cabeceras de seguridad en `_headers` y configuración para Wrangler en `wrangler.jsonc`).
-
+### bulk-file-renamer
+Herramienta CLI en Python para renombrar archivos en masa de forma segura (dry-run, reglas combinables, principios SOLID y tests con pytest).
 ---
 
 ## Contacto
