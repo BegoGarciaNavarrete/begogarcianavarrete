@@ -95,6 +95,8 @@ Recorrido formativo en el **Máster de Desarrollo Web Full Stack**, con acceso a
 
 ### bulk-file-renamer
 Herramienta CLI en Python para renombrar archivos en masa de forma segura (dry-run, reglas combinables, principios SOLID y tests con pytest).
+
+
 ---
 
 ## Contacto
