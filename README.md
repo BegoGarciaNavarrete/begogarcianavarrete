@@ -105,7 +105,7 @@ Si quieres proponer una colaboración, comentar una idea o compartir un proyecto
 
 [![Email](https://img.shields.io/badge/Email-bego.navarrete%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bego.navarrete@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-begogarcianavarrete-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/begogarcianavarrete)
-![LinkedIn](https://img.shields.io/badge/linkedin.com/in/begoña-garcía-navarrete-96222444b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/begogarcianavarrete)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Bego%C3%B1a_Garc%C3%ADa-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)]www.linkedin.com/in/begoña-garcía-navarrete-96222444b
 
 ---
 
